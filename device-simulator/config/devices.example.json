@@ -1,0 +1,32 @@
+{
+  "rpcUrl": "http://127.0.0.1:8545",
+  "registryAddress": "0xYourDeployedGeoRegistryAddress",
+  "loops": 1,
+  "devices": [
+    {
+      "label": "surveyor-alpha",
+      "metadata": "rooftop-reference-station",
+      "privateKey": "0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80",
+      "accuracyMeters": 1.2,
+      "intervalSeconds": 5,
+      "waypoints": [
+        { "lat": 28.613896, "lng": 77.209005, "alt": 230.12 },
+        { "lat": 28.613944, "lng": 77.208950, "alt": 230.34 },
+        { "lat": 28.613990, "lng": 77.208910, "alt": 230.60 }
+      ]
+    },
+    {
+      "label": "surveyor-beta",
+      "metadata": "mobile-mapper",
+      "privateKey": "0x59c6995e998f97a5a0044986fcca99571a36d2f50cc52b0e7f46f20b5ab1dbe",
+      "accuracyMeters": 2.4,
+      "intervalSeconds": 7,
+      "waypoints": [
+        { "lat": 28.612500, "lng": 77.207100, "alt": 228.4 },
+        { "lat": 28.612650, "lng": 77.207250, "alt": 228.7 },
+        { "lat": 28.612780, "lng": 77.207430, "alt": 229.0 }
+      ]
+    }
+  ]
+}
+

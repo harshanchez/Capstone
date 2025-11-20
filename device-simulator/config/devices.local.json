@@ -1,0 +1,30 @@
+{
+  "rpcUrl": "http://127.0.0.1:8545",
+  "registryAddress": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "loops": 1,
+  "devices": [
+    {
+      "label": "rover-alpha",
+      "metadata": "rooftop-station",
+      "privateKey": "0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80",
+      "accuracyMeters": 1.5,
+      "intervalSeconds": 3,
+      "waypoints": [
+        { "lat": 28.613900, "lng": 77.209000, "alt": 230.2, "proof": "alpha-fix-A" },
+        { "lat": 28.613960, "lng": 77.208950, "alt": 230.4, "proof": "alpha-fix-B" }
+      ]
+    },
+    {
+      "label": "rover-beta",
+      "metadata": "mobile-mapper",
+      "privateKey": "0x59c6995e998f97a5a0044966f0945389dc9e86dae88c7a8412f4603b6b78690d",
+      "accuracyMeters": 2.0,
+      "intervalSeconds": 4,
+      "waypoints": [
+        { "lat": 28.612600, "lng": 77.207200, "alt": 228.5, "proof": "beta-fix-A" },
+        { "lat": 28.612750, "lng": 77.207350, "alt": 228.9, "proof": "beta-fix-B" }
+      ]
+    }
+  ]
+}
+
